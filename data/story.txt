@@ -1,0 +1,4 @@
+NodeJS là một môi trường chạy JavaScript mã nguồn mở, đa nền tảng.
+Sức mạnh của NodeJS nằm ở cơ chế Event-driven và Non-blocking I/O.
+Hệ thống Stream giúp xử lý lượng dữ liệu lớn mà không tốn bộ nhớ RAM.
+Bài thực hành số 6 này giúp chúng ta làm chủ những kiến thức cốt lõi đó.

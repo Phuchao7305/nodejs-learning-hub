@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Streams Hub</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        max-width: 800px;
+        margin: 40px auto;
+        padding: 20px;
+        background: #f4f7f6;
+      }
+      h1 {
+        color: #2c3e50;
+        border-bottom: 2px solid #3498db;
+      }
+      .section {
+        background: white;
+        padding: 20px;
+        margin-bottom: 20px;
+        border-radius: 8px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      }
+      h3 {
+        margin-top: 0;
+        color: #e67e22;
+      }
+      input[type="text"] {
+        padding: 10px;
+        width: 60%;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+      }
+      button,
+      input[type="submit"] {
+        padding: 10px 20px;
+        background: #2ecc71;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+      button:hover {
+        background: #27ae60;
+      }
+      .back {
+        display: inline-block;
+        margin-top: 20px;
+        color: #3498db;
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Trang tổng hợp Streams</h1>
+
+    <div class="section">
+      <h3>4.1 Readable Stream</h3>
+      <p>Đọc nội dung từ file story.txt bằng Stream.</p>
+      <button onclick="location.href = '/read-story'">Đọc file ngay</button>
+    </div>
+
+    <div class="section">
+      <h3>4.2 Writable Stream</h3>
+      <form action="/write-log" method="POST">
+        <input type="text" name="data" placeholder="Nhập nội dung cần ghi..." />
+        <input type="submit" value="Ghi vào Log" />
+      </form>
+    </div>
+
+    <div class="section">
+      <h3>4.3 Transform Stream</h3>
+      <form action="/transform-text" method="POST">
+        <input type="text" name="text" placeholder="Nhập chữ thường..." />
+        <input type="submit" value="Viết hoa (Transform)" />
+      </form>
+    </div>
+
+    <div class="section">
+      <h3>4.4 Duplex Stream</h3>
+      <form action="/duplex-echo" method="POST">
+        <input type="text" name="echo" placeholder="Gửi gì nhận đó..." />
+        <input
+          type="submit"
+          value="Echo (Duplex)"
+          style="background: #9b59b6"
+        />
+      </form>
+    </div>
+
+    <a href="/" class="back">← Quay lại trang chủ</a>
+  </body>
+</html>

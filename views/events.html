@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>EventEmitter Demo</title>
+  </head>
+  <body>
+    <h1>Minh họa EventEmitter</h1>
+    <p>
+      Khi bạn truy cập trang này, một sự kiện <b>'log'</b> đã được gửi đến
+      server.
+    </p>
+    <p>
+      Hãy kiểm tra cửa sổ Terminal (Console) của VS Code để thấy log hoặc mở
+      file <b>data/log.txt</b>.
+    </p>
+    <hr />
+    <button onclick="triggerEvent()">Trigger thêm một Event!</button>
+
+    <script>
+      function triggerEvent() {
+        fetch("/event").then(() => alert("Đã trigger event thành công!"));
+      }
+    </script>
+    <br /><br />
+    <a href="/">Quay lại trang chủ</a>
+  </body>
+</html>
